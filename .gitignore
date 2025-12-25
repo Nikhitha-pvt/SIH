@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+floatchat_env/
+
+# Environment files and secrets
+.env
+.env.local
+.env.*.local
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Database / vector db artifacts
+argo_vectordb/
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ignore compiled extensions
+*.egg
+.env 
